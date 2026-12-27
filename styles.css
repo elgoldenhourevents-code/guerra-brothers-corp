@@ -927,3 +927,33 @@ main { padding-bottom: 5rem; }
     gap: 4rem;
   }
 }
+
+/* Real company photos */
+.hero-photo { object-position: 65% 40%; }
+.hero-shade {
+  background: linear-gradient(to right, rgba(11, 26, 20, 0.88), rgba(11, 26, 20, 0.62), rgba(11, 26, 20, 0.18));
+}
+.card-photo .photo-masonry { object-position: center 38%; }
+.card-photo .photo-backyard { object-position: center 15%; }
+.work-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  margin-top: 2.5rem;
+}
+.work-item { margin: 0; min-width: 0; }
+.work-item img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: 0.75rem;
+}
+.work-item figcaption {
+  margin-top: 0.65rem;
+  color: var(--forest);
+  font-weight: 600;
+}
+@media (min-width: 640px) {
+  .work-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
